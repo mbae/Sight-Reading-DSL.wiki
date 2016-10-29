@@ -19,10 +19,15 @@ generation to be perfect.
 The current schedule for each week looks like this:
 
 10/31 - Decide on a host language; Look into libraries that can output sheet music (partially done already); start designing the language
+
 11/7  - Finish designing and implementing a prototype of the language; Look into ways of generating music
+
 11/14 - Start implementing music generation; Add more possible characterizations of music to the language
+
 11/21 - Finish prototype of music generation; Incorporate additional advice about language design
+
 11/28 - Improve upon music generation to hopefully take into account more features about the music.
+
 12/05 - ???
 
 Generally, the first item on the list above is the main deliverable (minus the week of 10/31). I don't know what the
