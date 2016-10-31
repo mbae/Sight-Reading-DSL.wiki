@@ -18,9 +18,9 @@ generation to be perfect.
 ## Implementation plan
 The current schedule for each week looks like this:
 
-10/31 - Decide on a host language; Look into libraries that can output sheet music (partially done already); start designing the language
+10/31 - Decide on a host language; Look into libraries that can output sheet music (partially done already); Create an intermediate representation for the language.
 
-11/7  - Finish designing and implementing a prototype of the language; Look into ways of generating music
+11/7  - Design the external language; Look into ways of generating music
 
 11/14 - Start implementing music generation; Add more possible characterizations of music to the language
 
