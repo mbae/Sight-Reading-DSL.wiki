@@ -72,8 +72,8 @@ with Python.
 I have not made any significant syntax design decisions yet. As for an overview
 of my system. I'd like it to follow this form:
 
- 1. Written language parsed into IR
- 2. IR translated into something exportable to Python
+ 1. Written language parsed into Scala IR
+ 2. Scala IR translated into something exportable to Python
  3. Python "IR" into Abjad syntax
  4. Abjad code into sheet music
 
