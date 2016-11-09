@@ -15,9 +15,14 @@ For example:
 + AllPossibleNotes array: The first few indices of this array are: {A, A#, B, C} etc. (see my code for more details about how I handle enharmonic notes -- it's definitely a bit tricky). 
 
 NoteProducer finds the index of the root of the chord, and then finds the second note of the chord at
+
 > AllPossibleNotes[index of root chord]+4 
+
 and finds the third note of the chord at 
+
 > AllPossibleNotes[index of root chord]+7. 
+
+
 Maybe you can use a similar idea for generating the notes in a scale!
 
 To address this comment: "I feel my critique partners can help me in terms of what the language should and shouldn't be able to do" -- I have some ideas!
