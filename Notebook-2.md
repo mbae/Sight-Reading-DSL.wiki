@@ -2,31 +2,20 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+Last week's critique helped me understand what kinds of things may or may not be difficult to implement in my DSL. For example, allowing the user specify a style of music might be a little too hard to implement. In giving users as much power as possible, Sophia recommended allowing the user specify concrete patterns like alberti bass. Sophia also gives nice suggestions on how to structure my notes with respect to quality of scale, etc. I will be thinking about letting the user specify common patterns in music. 
 
 ## Description
 
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+So I have a rough but working implementation of my DSL. The users are allowed to specify which scales they want to see for each bar. In order to make this easier, I let the user specify scales for a contiguous number of bars in one line. Unfortunately, my final output right now isn't sheet music because of some problems with my Lilypond backend for Abjad, but I do have the right Abjad code in making the sheet music.
+
+The overall implementation is a little clunky right now. It takes in valid code in my DSL, parses it into my intermediate representation. Then it writes out a bunch of tuples that represent scales, whether they are major or minor, and duration in bars. This file is then read into a python script that properly converts the file into a valid Abjad program, and should output the sheet music as a pdf.
 
 ## Questions
 
-**What is the most pressing issue for your project? What design decision do
-you need to make, what implementation issue are you trying to solve, or how
-are you evaluating your design and implementation?**
+One issue I have is to create a smooth transition between scala and python. I think there are a couple of options right now:
+ * I could look into Scala subprocessses and try to use them as a way to call python within Scala. That way users don't have to do anything except. The downside to this whole process is that I am doing a lot of parsing and converting to get to my Abjad code. I think it might be good in considering parsing in Python instead as Daniel is doing.
+ * Again, the other option then would be to parse everything in Python. I think I'll talk to Daniel more and see if that's a good option.
 
-**What questions do you have for your critique partners? How can they best help
-you?**
+Another issue is to decide what features to support next. Should I try having multiple notes on the same line? Should I try implementing different time signatures? Different clefs? I think a lot of these are valid paths I can take.
 
-**How much time did you spend on the project this week? If you're working in a
-team, how did you share the labor?**
+It would be nice to receive feedback on the above issues. I've spent 5-6 hours working on my DSL.
