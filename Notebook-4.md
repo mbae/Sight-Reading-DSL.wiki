@@ -10,6 +10,8 @@ helpful in addressing the most pressing issues in your project? How will you
 incorporate the feedback into your work? Will you change something about the 
 design, implementation, or evaluation as a result?
 
+The last critique by Sophia gave nice insight on how to fix some problems I have been having. The critique also mentioned certain directions I could go. This was perhaps the most important information in the critique as it helped me decided to focus on building expressiveness in the language. The result is now a more expressive DSL.
+
 ## Description
 
 **TODO:** Fill in this part with information about your work this week:
@@ -18,6 +20,30 @@ exciting milestones, preliminary results, etc. Feel free to include images
 (e.g., a sketch of the design or a screenshot of a running program), links to
 code, and any other resources that you think will help clearly convey your
 design process.
+
+`time: 3/4
+key: A major
+
+3/4 for 2 bars;
+
+def recapitulation {
+	G major for 2 bars;
+	e minor, 6/8 for 2 bars;
+	secondTheme;
+}
+
+def secondTheme {
+	d minor, 6/8 for 3 bars;
+	a minor for 3 bars;
+	
+}
+
+recapitulation;
+A major, 4/4 for 4 bars;
+b minor, 3/4 for 4 bars;
+E major, 6/8 for 4 bars;
+A major, 4/4 for 4 bars;
+secondTheme 2 times;`
 
 ## Questions
 
