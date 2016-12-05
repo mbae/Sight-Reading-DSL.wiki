@@ -47,14 +47,17 @@ A major, 4/4 for 4 bars;
 secondTheme 2 times;
 ```
 
-![example](https://github.com/mbae/Sight-Reading-DSL/blob/master/0054.pdf)
+One possible output of this program can be found on my github [here](https://github.com/mbae/Sight-Reading-DSL/blob/master/0054.pdf).
 
+![stuff](https://raw.githubusercontent.com/mbae/Sight-Reading-DSL/4e6ed75ca18d38a21d6aa61975ab19b02bb492d2/0054.pdf)
 
 ## Questions
 
 **What is the most pressing issue for your project? What design decision do
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
+
+
 
 **What questions do you have for your critique partners? How can they best help
 you?**
