@@ -47,9 +47,7 @@ A major, 4/4 for 4 bars;
 secondTheme 2 times;
 ```
 
-One possible output of this program can be found on my github [here](https://github.com/mbae/Sight-Reading-DSL/blob/master/0054.pdf).
-
-![stuff](https://raw.githubusercontent.com/mbae/Sight-Reading-DSL/4e6ed75ca18d38a21d6aa61975ab19b02bb492d2/0054.pdf)
+One possible output of this program can be found on my github [here](https://raw.githubusercontent.com/mbae/Sight-Reading-DSL/4e6ed75ca18d38a21d6aa61975ab19b02bb492d2/0054.pdf).
 
 ## Questions
 
