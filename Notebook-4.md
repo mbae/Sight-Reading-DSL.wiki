@@ -21,7 +21,9 @@ exciting milestones, preliminary results, etc. Feel free to include images
 code, and any other resources that you think will help clearly convey your
 design process.
 
-`time: 3/4
+I'm really glad I got variables to work in my DSL. Now users can specify variables to make programming easier. There are also global variables like time and key signature that one can setup to make it easier to write as well. I'm also glad that I am able to detect cycles in variable definitions so that we don't get into an infinite loop. An example program is shown below.
+```
+time: 3/4
 key: A major
 
 3/4 for 2 bars;
@@ -35,7 +37,6 @@ def recapitulation {
 def secondTheme {
 	d minor, 6/8 for 3 bars;
 	a minor for 3 bars;
-	
 }
 
 recapitulation;
@@ -43,7 +44,11 @@ A major, 4/4 for 4 bars;
 b minor, 3/4 for 4 bars;
 E major, 6/8 for 4 bars;
 A major, 4/4 for 4 bars;
-secondTheme 2 times;`
+secondTheme 2 times;
+```
+
+![example](https://github.com/mbae/Sight-Reading-DSL/blob/master/0054.pdf)
+
 
 ## Questions
 
