@@ -47,7 +47,7 @@ A major, 4/4 for 4 bars;
 secondTheme 2 times;
 ```
 
-One possible output of this program can be found on my github [here](https://raw.githubusercontent.com/mbae/Sight-Reading-DSL/4e6ed75ca18d38a21d6aa61975ab19b02bb492d2/0054.pdf).
+One possible output of this program can be found on my github [here](https://github.com/mbae/Sight-Reading-DSL/blob/master/0054.pdf).
 
 ## Questions
 
@@ -55,10 +55,16 @@ One possible output of this program can be found on my github [here](https://raw
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+For the remainder of the project, I don't know whether I should add more content (scales and other patterns) that the user can specify or focus more on control flow (if statements and loops). 
 
+I am also wondering whether I should try to give better error messages. I give pretty basic error messages that tell the user if they are missing a variable or if there is a cycle in variable definitions. However, I haven't done it so that it tells which line the error is from within the code and printing out the line that is at fault.
 
 **What questions do you have for your critique partners? How can they best help
 you?**
 
+Any suggestions on the direction? I know you all have mentioned stuff like implementing two-hand sight-reading, but I'm curious what else could be done. Maybe I should have another option within the language specifying how many different pieces of music the user wants. For example, I might want 10 different versions of the music my program requests.
+
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+
+I spent roughly 10-12 hours.
