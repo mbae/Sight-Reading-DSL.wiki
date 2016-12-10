@@ -77,4 +77,6 @@ b minor, 3/4 for 4 bars;
 secondTheme 2 times;
 ```
 
-This is a program that captures all the features so far.
+This is a program that captures all the features so far. The first two lines describe the global variables time and key. These two variables can be specified so that users do not have to write the key or time signature when writing a statement. The first line of the definition of `recapitulation` has the time signature omitted because the time signature is implied. Another thing to note is that definitions can also have variables in them. When `recapitulation` is expanded out, it will be 6 statements long.
+
+Users are able to currently specify major and minor keys for now. In addition, users are also able to specify variables with repetition, as shown in the last line `secondTheme 2 times;`. This reduces the amount of code someone would have to write if their program has a lot of patterns/repetition.
