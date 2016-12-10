@@ -76,3 +76,5 @@ b minor, 3/4 for 4 bars;
 
 secondTheme 2 times;
 ```
+
+This is a program that captures all the features so far.
