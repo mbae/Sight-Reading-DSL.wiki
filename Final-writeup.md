@@ -51,6 +51,7 @@ time: 3/4;
 key: A major;
 
 5/4 for 2-8 bars;
+variation;
 
 def recapitulation {
 	G major for 2 bars;
@@ -77,6 +78,19 @@ b minor, 3/4 for 4 bars;
 secondTheme 2 times;
 ```
 
-This is a program that captures all the features so far. The first two lines describe the global variables time and key. These two variables can be specified so that users do not have to write the key or time signature when writing a statement. The first line of the definition of `recapitulation` has the time signature omitted because the time signature is implied. Another thing to note is that definitions can also have variables in them. When `recapitulation` is expanded out, it will be 6 statements long.
+This is a program that captures all the features so far. The first two lines describe the global variables time and key. These two variables can be specified so that users do not have to write the key or time signature when writing a statement. The first line of the definition of `recapitulation` has the time signature omitted because the time signature is implied. Another thing to note is that definitions can also have variables in them. When `recapitulation` is expanded out, it will be 6 statements long. Users are also able to specify ranges of bars, as in the statement `5/4 for 2-8 bars;`. The DSL will then randomly choose between having 2-8 bars
 
-Users are able to currently specify major and minor keys for now. In addition, users are also able to specify variables with repetition, as shown in the last line `secondTheme 2 times;`. This reduces the amount of code someone would have to write if their program has a lot of patterns/repetition.
+Users are able to currently specify major and minor keys for now. In addition, users are also able to specify variables with repetition, as shown in the last line `secondTheme 2 times;`. This reduces the amount of code someone would have to write if their program has a lot of patterns/repetition. Note that users are also allowed to use variables whose definitions come after the use of the variable.
+
+If one's program were saved as `myProgram` at the top directory of this DSL, the command to running it would look like `./srg myProgram name [numberOfTimes]`. The `name` specifies the name of the output. The `numberOfTimes` argument is an optional argument that specifies the number of times the DSL should be run. If, for example, the user wanted 5 different pieces of music specified by the program, then all he or she would have to do is specify `numberOfTimes` to be 5. The output is still saved as one pdf but now with 5 variations.
+
+## Language Implementation
+
+When implementing this DSL, I decided to use Scala and Python. Scala is used because it is able to handle abstract syntax trees nicely. In other languages like C++ and Python, one would have to use the visitor pattern because case classes don't exist in those languages. I chose Python as well because Python has an abundance of support for writing music through programs. I also decided that this would be an external DSL because I wanted a lot of control of what my user could write. I wanted to make the language as intuitive as possible, and in the process, I felt that writing an external DSL gave me a lot of space in reaching for this goal.
+
+The process of creating sheet music can be described as follows:
+1. The DSL parses the language into case classes (our first intermediate representation (IR)).
+2. The DSL then does a couple of passes through the first IR. This is to find cycles in definitions as well as initialize definitions of variables.
+3. The DSL then writes to a file (our second IR) and calls a subprocess that runs our algorithm in Python through this second IR.
+4. The algorithm writes to the output folder found at the top of the directory.
+
