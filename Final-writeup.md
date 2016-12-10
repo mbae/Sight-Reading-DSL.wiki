@@ -84,6 +84,7 @@ Users are able to currently specify major and minor keys for now. In addition, u
 
 If one's program were saved as `myProgram` at the top directory of this DSL, the command to running it would look like `./srg myProgram name [numberOfTimes]`. The `name` specifies the name of the output. The `numberOfTimes` argument is an optional argument that specifies the number of times the DSL should be run. If, for example, the user wanted 5 different pieces of music specified by the program, then all he or she would have to do is specify `numberOfTimes` to be 5. The output is still saved as one pdf but now with 5 variations.
 
+An example output of this program can be found as "example.pdf" in the repository.
 ## Language Implementation
 
 When implementing this DSL, I decided to use Scala and Python. Scala is used because it is able to handle abstract syntax trees nicely. In other languages like C++ and Python, one would have to use the visitor pattern because case classes don't exist in those languages. I chose Python as well because Python has an abundance of support for writing music through programs. I also decided that this would be an external DSL because I wanted a lot of control of what my user could write. I wanted to make the language as intuitive as possible, and in the process, I felt that writing an external DSL gave me a lot of space in reaching for this goal.
