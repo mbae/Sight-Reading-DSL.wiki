@@ -17,5 +17,62 @@ The basic building block of this DSL are statements about bars. In the statement
 def recapitulation {
     A major, 6/8 for 4 bars;
     e minor, 4/4 for 2 bars;
-    G major, 5/4 for 6 bars;
+    G major, 5/4 for 2-4 bars;
+}
+```
+Users are then able to use the definition again throughout their program as `recapitulation;`. Control flow is currently not available in the DSL, but I believe it would make for interesting programs. It would achieve another level of randomness that is still controlled to some degree. Inputs, as described above, would be of the form of documents with statements. Output would be a pdf of sheet music.
+
+Programs can often go wrong based by specifying wrong keys, missing semicolons and braces, and other spelling mistakes. The language is able to tell the user through a terminal window which line and column the error happened. Other errors are semantic, such as cyclic definitions. Take the following example:
+```
+def recapitulation {
+    Bb major for 4 bars;
+    recapitulation;
+}
+```
+If this were not handled nicely, then the program would go into an infinite loop trying to resolve this error. The DSL currently gives a error message saying there is a cycle. How this is done will be describe in more detail below.
+
+There are several other DSLs in the domain. Here is a set of links that Milo Han, a previous CS111 student, that show other DSLs in the domain:
+
+[http://www.randomsheetmusic.com/][Random Sheet Music] Randomly generates music for single clef instruments.
+
+[http://www.link.cs.cmu.edu/melody-generator/][Melisma Stochastic Melody Generator ] Generates midi files based on constraints given by the users.
+
+[https://www.cs.hmc.edu/~keller/jazz/improvisor/][Impro-visor] Generates single line jazz improvisations over lead sheets. It can be used to practice jazz improvisation.
+
+[https://www.sightreadingfactory.com/][Sight Reading Factory] Commerical software that generates surprisingly good sheet music. Users pay to use it.
+
+They are good in their own ways. They take into account basic features of music such as time, key, and duration.
+However, I think it would be cool to have more features available classical or jazz musicians. In addition, some of these DSLs are not free.
+
+## Example program
+Here is an example program:
+```
+time: 3/4;
+key: A major;
+
+5/4 for 2-8 bars;
+
+def recapitulation {
+	G major for 2 bars;
+	e minor, 6/8 for 2 bars;
+	secondTheme;
+}
+
+def secondTheme {
+	d minor, 6/8 for 3 bars;
+	a minor for 3 bars;
+	variation;
+}
+
+def variation {
+	F major for 2 bars;
+	Bb major for 2 bars;
+}
+
+recapitulation;
+4/4, A major for 4 bars;
+b minor, 3/4 for 4 bars;
+
+
+secondTheme 2 times;
 ```
