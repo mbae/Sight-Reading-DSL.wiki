@@ -33,7 +33,7 @@ If this were not handled nicely, then the program would go into an infinite loop
 
 There are several other DSLs in the domain. Here is a set of links that Milo Han, a previous CS111 student, that show other DSLs in the domain:
 
-[http://www.randomsheetmusic.com/][Random Sheet Music] Randomly generates music for single clef instruments.
+[Random Sheet Music](http://www.randomsheetmusic.com/) Randomly generates music for single clef instruments.
 
 [http://www.link.cs.cmu.edu/melody-generator/][Melisma Stochastic Melody Generator ] Generates midi files based on constraints given by the users.
 
