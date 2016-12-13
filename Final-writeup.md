@@ -80,6 +80,8 @@ secondTheme 2 times;
 
 This is a program that captures all the features so far. The first two lines describe the global variables time and key. These two variables can be specified so that users do not have to write the key or time signature when writing a statement. The first line of the definition of `recapitulation` has the time signature omitted because the time signature is implied. Another thing to note is that definitions can also have variables in them. When `recapitulation` is expanded out, it will be 6 statements long. Users are also able to specify ranges of bars, as in the statement `5/4 for 2-8 bars;`. The DSL will then randomly choose between having 2-8 bars
 
+Possible major keys include `C,F,Bb,Eb,Ab,Db,C#,Gb,F#,Cb,B,E,A,G,D`. Possible minor keys include `c#,g#,d#,a#,ab,eb,bb,a,e,b,f,c,g,d`.
+
 Users are able to currently specify major and minor keys for now. In addition, users are also able to specify variables with repetition, as shown in the last line `secondTheme 2 times;`. This reduces the amount of code someone would have to write if their program has a lot of patterns/repetition. Note that users are also allowed to use variables whose definitions come after the use of the variable.
 
 If one's program were saved as `myProgram` at the top directory of this DSL, the command to running it would look like `./srg myProgram name [numberOfTimes]`. The `name` specifies the name of the output. The `numberOfTimes` argument is an optional argument that specifies the number of times the DSL should be run. If, for example, the user wanted 5 different pieces of music specified by the program, then all he or she would have to do is specify `numberOfTimes` to be 5. The output is still saved as one pdf but now with 5 variations.
