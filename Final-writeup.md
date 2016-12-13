@@ -35,11 +35,11 @@ There are several other DSLs in the domain. Here is a set of links that Milo Han
 
 [Random Sheet Music](http://www.randomsheetmusic.com/) Randomly generates music for single clef instruments.
 
-[http://www.link.cs.cmu.edu/melody-generator/][Melisma Stochastic Melody Generator ] Generates midi files based on constraints given by the users.
+[Melisma Stochastic Melody Generator](http://www.link.cs.cmu.edu/melody-generator/) Generates midi files based on constraints given by the users.
 
-[https://www.cs.hmc.edu/~keller/jazz/improvisor/][Impro-visor] Generates single line jazz improvisations over lead sheets. It can be used to practice jazz improvisation.
+[Impro-visor](https://www.cs.hmc.edu/~keller/jazz/improvisor/) Generates single line jazz improvisations over lead sheets. It can be used to practice jazz improvisation.
 
-[https://www.sightreadingfactory.com/][Sight Reading Factory] Commerical software that generates surprisingly good sheet music. Users pay to use it.
+[Sight Reading Factory](https://www.sightreadingfactory.com/) Commerical software that generates surprisingly good sheet music. Users pay to use it.
 
 They are good in their own ways. They take into account basic features of music such as time, key, and duration.
 However, I think it would be cool to have more features available classical or jazz musicians. In addition, some of these DSLs are not free.
